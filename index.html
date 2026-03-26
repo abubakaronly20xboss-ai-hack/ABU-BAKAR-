@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ABU BAKAR ONLY BOSS AI HACK</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #000; font-family: 'Courier New', monospace; }
+        iframe { width: 100%; height: 100%; border: none; position: absolute; z-index: 1; }
+
+        #hack-tool {
+            position: fixed; top: 120px; left: 20px; width: 240px;
+            background: rgba(0, 0, 0, 0.95); border: 2.5px solid #00ff00;
+            color: #00ff00; z-index: 100000; box-shadow: 0 0 20px rgba(0, 255, 0, 0.6);
+            cursor: move; touch-action: none; border-radius: 5px;
+        }
+
+        /* সিদ্দিক স্টাইল হেডার বক্স */
+        .header { 
+            display: flex; align-items: center; padding: 10px; 
+            border: 1.5px solid #00ff00; margin: 5px;
+            background: rgba(0, 255, 0, 0.05); border-radius: 3px;
+        }
+        .header img { width: 45px; height: 45px; border: 2px solid #00ff00; border-radius: 4px; margin-right: 10px; object-fit: cover; }
+        .header-text { font-size: 10px; font-weight: bold; line-height: 1.3; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        #main-hack { padding: 10px; text-align: center; }
+        
+        /* পিরিয়ড সেকশন */
+        .period-label { font-size: 11px; color: #00ff00; margin-bottom: 2px; }
+        #period-num { font-size: 14px; display: block; margin-bottom: 12px; font-weight: bold; color: #00ff00; letter-spacing: 1px; }
+
+        /* স্মল/বিগ রেজাল্ট বক্স */
+        .result-container {
+            border: 2px solid #00ff00; margin: 10px 5px;
+            padding: 10px; border-radius: 4px; background: rgba(0, 255, 0, 0.02);
+        }
+        #result-box { font-size: 38px; font-weight: bold; text-shadow: 0 0 15px currentColor; }
+
+        /* টাইমার বক্স */
+        #timer-box { font-size: 19px; color: #ffff00; margin-bottom: 15px; font-weight: bold; text-transform: uppercase; }
+
+        /* বাটন স্টাইল - হুবহু আপনার স্ক্রিনশটের মতো কালার */
+        .footer-btns { display: flex; justify-content: space-between; padding: 0 5px 10px 5px; gap: 5px; }
+        .small-btn { 
+            background: transparent; border: 1.5px solid #00ff00; 
+            color: #00ff00; padding: 6px 4px; font-size: 10px; 
+            cursor: pointer; font-weight: bold; text-transform: uppercase;
+            flex: 1; border-radius: 2px;
+        }
+        /* EXIT বাটন কালার আলাদা করা হয়েছে */
+        .exit-btn { border-color: #ff3333; color: #ff3333; }
+
+        /* লগইন স্ক্রিন সেটিংস */
+        #login-screen { padding: 20px; text-align: center; }
+        input { 
+            width: 88%; padding: 10px; background: transparent; 
+            border: 1.5px solid #00ff00; color: #00ff00; 
+            margin-bottom: 15px; outline: none; text-align: center; 
+            font-size: 13px; border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<iframe src="https://dkwin10.com/#/register?invitationCode=27876108513"></iframe>
+
+<div id="hack-tool">
+    <div class="header">
+        <img src="https://i.ibb.co.com/FvGzSmH/IMG-20260314-221052-672.jpg" alt="Logo">
+        <div class="header-text">ABU BAKAR ONLY BOSS<br>ORIGINAL AI HACK</div>
+    </div>
+
+    <div id="login-screen" style="display: block;">
+        <input type="password" id="passInput" placeholder="ENTER PASSWORD...">
+        <button class="small-btn" style="width: 100%; font-size: 13px;" onclick="login()">LOGIN SYSTEM</button>
+    </div>
+
+    <div id="main-hack" style="display: none;">
+        <div class="period-label">Period:</div>
+        <div id="period-num">Loading...</div>
+        
+        <div class="result-container">
+            <div id="result-box">WAITING</div>
+        </div>
+
+        <div id="timer-box">TIME: --s</div>
+
+        <div class="footer-btns">
+            <button class="small-btn" onclick="toggleHide()">[ HIDE ]</button>
+            <button class="small-btn" onclick="window.open('http://t.me/BDT_20X_TM_OWNER')">[ TG ]</button>
+            <button class="small-btn exit-btn" onclick="location.reload()">[ EXIT ]</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Draggable Logic
+    var tool = document.getElementById("hack-tool");
+    var active = false, currentX, currentY, initialX, initialY, xOffset = 0, yOffset = 0;
+    tool.addEventListener("touchstart", dragStart, false);
+    tool.addEventListener("touchend", dragEnd, false);
+    tool.addEventListener("touchmove", drag, false);
+
+    function dragStart(e) {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'BUTTON') return;
+        initialX = e.touches[0].clientX - xOffset;
+        initialY = e.touches[0].clientY - yOffset;
+        active = true;
+    }
+    function dragEnd() { active = false; initialX = currentX; initialY = currentY; }
+    function drag(e) {
+        if (active) {
+            e.preventDefault();
+            currentX = e.touches[0].clientX - initialX;
+            currentY = e.touches[0].clientY - initialY;
+            xOffset = currentX; yOffset = currentY;
+            tool.style.transform = "translate3d(" + currentX + "px, " + currentY + "px, 0)";
+        }
+    }
+
+    function login() {
+        if(document.getElementById("passInput").value === "BOSS908") {
+            document.getElementById("login-screen").style.display = "none";
+            document.getElementById("main-hack").style.display = "block";
+            startHack();
+        } else { alert("Wrong Password!"); }
+    }
+
+    function startHack() {
+        setInterval(() => {
+            let now = new Date();
+            let seconds = now.getSeconds();
+            let remaining = 30 - (seconds % 30);
+            document.getElementById("timer-box").innerHTML = "TIME: " + remaining + "s";
+            
+            let pDate = now.getFullYear() + ("0" + (now.getMonth() + 1)).slice(-2) + ("0" + now.getDate()).slice(-2);
+            let totalIntervals = Math.floor(((now.getHours() * 3600) + (now.getMinutes() * 60) + seconds) / 30);
+            
+            // টাইমিং এবং পিরিয়ড সিঙ্ক করা হয়েছে
+            let serial = totalIntervals + 49281; 
+            document.getElementById("period-num").innerHTML = pDate + "1000" + serial;
+
+            if (remaining === 30 || document.getElementById("result-box").innerHTML === "WAITING") {
+                let res = Math.random() > 0.5 ? "BIG" : "SMALL";
+                document.getElementById("result-box").innerHTML = res;
+                document.getElementById("result-box").style.color = (res === "BIG") ? "#00ffff" : "#ff3333";
+            }
+        }, 1000);
+    }
+
+    function toggleHide() { tool.style.opacity = (tool.style.opacity === "0.2") ? "1" : "0.2"; }
+</script>
+</body>
+</html>
